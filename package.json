@@ -1,0 +1,18 @@
+{
+  "name": "nextjs-react-foundations-course",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "Yosep Ryan Agusta <studioyosepra@gmail.com> (https://yosepra.github.io)",
+  "license": "MIT",
+  "packageManager": "pnpm@10.30.3",
+  "dependencies": {
+    "next": "14.0.3",
+    "react": "18.3.1",
+    "react-dom": "18.3.1"
+  }
+}
