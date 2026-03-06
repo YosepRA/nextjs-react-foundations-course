@@ -1,18 +1,13 @@
-const app = document.getElementById('app');
-const root = ReactDOM.createRoot(app);
+import React from 'react';
+
+import LikeButton from './like-button.jsx';
 
 function Header({ title }) {
   return <h1 className="display-3">{title ? title : 'Default title'}</h1>;
 }
 
 function HomePage() {
-  const [likes, setLikes] = React.useState(0);
-
   const names = ['Ada Lovelace', 'Grace Hopper', 'Margaret Hamilton'];
-
-  const handleLikeClick = () => {
-    setLikes((l) => l + 1);
-  };
 
   return (
     <div>
@@ -24,15 +19,9 @@ function HomePage() {
         ))}
       </ul>
 
-      <button
-        type="button"
-        className="btn btn-primary"
-        onClick={handleLikeClick}
-      >
-        Likes: {likes}
-      </button>
+      <LikeButton />
     </div>
   );
 }
 
-root.render(<HomePage />);
+export default HomePage;
